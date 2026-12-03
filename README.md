@@ -17,4 +17,4 @@ node tools/narrate.mjs story.md episodes/NNN-slug.mp3 af_heart
 node tools/build-feed.mjs
 ```
 
-Narration: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) via kokoro-js, running on CPU.
+Narration: full-precision [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) via kokoro-js, running on CPU, MP3 at 128 kbps. Override with KOKORO_DTYPE, MP3_KBPS, CHUNK_CHARS.

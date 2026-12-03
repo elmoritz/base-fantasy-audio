@@ -30,7 +30,7 @@ function toParagraphs(md) {
 }
 
 // Keep each request well under Kokoro's token window.
-function chunks(paragraph, max = 400) {
+function chunks(paragraph, max = Number(process.env.CHUNK_CHARS || 900)) {
   const sentences = paragraph.match(/[^.!?…]+[.!?…]+["'”’)]*\s*|[^.!?…]+$/g) || [paragraph];
   const out = [];
   let cur = "";
@@ -42,7 +42,7 @@ function chunks(paragraph, max = 400) {
   return out;
 }
 
-const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype: "q8", device: "cpu" });
+const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype: process.env.KOKORO_DTYPE || "fp32", device: "cpu" });
 const paragraphs = toParagraphs(readFileSync(input, "utf8"));
 let rate = 24000;
 const parts = [];
@@ -50,7 +50,7 @@ for (const [i, p] of paragraphs.entries()) {
   for (const c of chunks(p)) {
     const audio = await tts.generate(c, { voice });
     rate = audio.sampling_rate;
-    parts.push(audio.audio, new Float32Array(Math.round(rate * 0.25)));
+    parts.push(audio.audio, new Float32Array(Math.round(rate * 0.12)));
   }
   parts.push(new Float32Array(Math.round(rate * (i === 0 ? 1.2 : 0.5))));
 }
@@ -59,7 +59,7 @@ const pcm = new Int16Array(total);
 let o = 0;
 for (const a of parts) for (const v of a) pcm[o++] = Math.max(-1, Math.min(1, v)) * 32767;
 
-const enc = new Mp3Encoder(1, rate, 64);
+const enc = new Mp3Encoder(1, rate, Number(process.env.MP3_KBPS || 128));
 const mp3 = [];
 for (let i = 0; i < pcm.length; i += 1152) {
   const b = enc.encodeBuffer(pcm.subarray(i, i + 1152));
