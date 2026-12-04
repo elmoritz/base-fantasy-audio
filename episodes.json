@@ -9,5 +9,16 @@
     "published": "2026-12-03T22:45:00Z",
     "status": "merged",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-002",
+    "title": "2. The Lighthouse Without a Sea, Chapter One: The Evening Routine",
+    "description": "A lighthouse still burns in a valley where the sea dried up long ago. Wren Ashby turns up as the keeper's new apprentice, sent by the god who lives in the lamp oil, and on her first night something on the horizon answers the light.",
+    "file": "episodes/002-the-lighthouse-without-a-sea-1.mp3",
+    "bytes": 11405184,
+    "seconds": 713,
+    "published": "2026-12-04T06:40:00Z",
+    "status": "merged",
+    "voice": "af_heart"
   }
 ]

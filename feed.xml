@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>2. The Lighthouse Without a Sea, Chapter One: The Evening Routine</title>
+      <description>A lighthouse still burns in a valley where the sea dried up long ago. Wren Ashby turns up as the keeper's new apprentice, sent by the god who lives in the lamp oil, and on her first night something on the horizon answers the light.</description>
+      <enclosure url="https://elmoritz.github.io/base-fantasy-audio/episodes/002-the-lighthouse-without-a-sea-1.mp3" length="11405184" type="audio/mpeg"/>
+      <guid isPermaLink="false">thursday-tales-002</guid>
+      <pubDate>Fri, 04 Dec 2026 06:40:00 GMT</pubDate>
+      <itunes:duration>00:11:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1. The Lantern-Keeper's Step</title>
       <description>Mara Fell lights the lanterns on Wick Street and sweeps her step. One morning a boy in squeaky new armour is sitting on it.</description>
       <enclosure url="https://elmoritz.github.io/base-fantasy-audio/episodes/001-the-lantern-keepers-step.mp3" length="3835392" type="audio/mpeg"/>
