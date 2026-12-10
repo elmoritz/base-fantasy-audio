@@ -42,5 +42,16 @@
     "published": "2026-12-10T15:03:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-006",
+    "title": "6. The Lighthouse Without a Sea, Chapter Four: Signals",
+    "description": "An old book of light signals comes out of a sea chest, and Wren learns to work the shutter. When they finally ask their question across the flats, the reply makes no sense.",
+    "file": "episodes/006-the-lighthouse-without-a-sea-4.mp3",
+    "bytes": 12585984,
+    "seconds": 787,
+    "published": "2026-12-10T15:04:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
