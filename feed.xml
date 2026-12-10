@@ -12,12 +12,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>2. The Lighthouse Without a Sea, Chapter One: The Evening Routine</title>
-      <description>A lighthouse still burns in a valley where the sea dried up long ago. Wren Ashby turns up as the keeper's new apprentice, sent by the god who lives in the lamp oil, and on her first night something on the horizon answers the light.</description>
-      <enclosure url="https://elmoritz.github.io/base-fantasy-audio/episodes/002-the-lighthouse-without-a-sea-1.mp3" length="11405184" type="audio/mpeg"/>
-      <guid isPermaLink="false">thursday-tales-002</guid>
-      <pubDate>Fri, 04 Dec 2026 06:40:00 GMT</pubDate>
-      <itunes:duration>00:11:53</itunes:duration>
+      <title>3. The Lighthouse Without a Sea, Chapter One: The Girl Who Hears Things</title>
+      <description>In Low Harrow, Wren Ashby hears the small gods in ovens and hearths and has learned to keep quiet about it. Then the town decides to let the old lighthouse go dark, and one night every flame in the house speaks with the same voice.
+
+Draft: published before author review. Nothing in it is canon.</description>
+      <enclosure url="https://elmoritz.github.io/base-fantasy-audio/episodes/003-the-lighthouse-without-a-sea-1.mp3" length="12204288" type="audio/mpeg"/>
+      <guid isPermaLink="false">thursday-tales-003</guid>
+      <pubDate>Thu, 10 Dec 2026 15:01:00 GMT</pubDate>
+      <itunes:duration>00:12:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

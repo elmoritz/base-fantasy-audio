@@ -11,14 +11,14 @@
     "voice": "af_heart"
   },
   {
-    "id": "thursday-tales-002",
-    "title": "2. The Lighthouse Without a Sea, Chapter One: The Evening Routine",
-    "description": "A lighthouse still burns in a valley where the sea dried up long ago. Wren Ashby turns up as the keeper's new apprentice, sent by the god who lives in the lamp oil, and on her first night something on the horizon answers the light.",
-    "file": "episodes/002-the-lighthouse-without-a-sea-1.mp3",
-    "bytes": 11405184,
-    "seconds": 713,
-    "published": "2026-12-04T06:40:00Z",
-    "status": "merged",
+    "id": "thursday-tales-003",
+    "title": "3. The Lighthouse Without a Sea, Chapter One: The Girl Who Hears Things",
+    "description": "In Low Harrow, Wren Ashby hears the small gods in ovens and hearths and has learned to keep quiet about it. Then the town decides to let the old lighthouse go dark, and one night every flame in the house speaks with the same voice.",
+    "file": "episodes/003-the-lighthouse-without-a-sea-1.mp3",
+    "bytes": 12204288,
+    "seconds": 763,
+    "published": "2026-12-10T15:01:00Z",
+    "status": "draft",
     "voice": "af_heart"
   }
 ]
