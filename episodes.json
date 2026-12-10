@@ -53,5 +53,16 @@
     "published": "2026-12-10T15:04:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-007",
+    "title": "7. The Lighthouse Without a Sea, Chapter Five: Low Harrow",
+    "description": "Wren goes back up to Low Harrow to argue for the lighthouse's oil. She fumbles at the council hall, and finds help where she didn't expect it, in an old harbour office and on a chart nobody asks about.",
+    "file": "episodes/007-the-lighthouse-without-a-sea-5.mp3",
+    "bytes": 13405824,
+    "seconds": 838,
+    "published": "2026-12-10T15:05:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
