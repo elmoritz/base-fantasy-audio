@@ -75,5 +75,16 @@
     "published": "2026-12-10T15:06:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-009",
+    "title": "9. The Lighthouse Without a Sea, Chapter Seven: The Crossing",
+    "description": "Three days and nights alone on the Saltbed: brine pools, old boat ribs and tall grey birds. When the white rises again, Wren remembers what the beam taught her.",
+    "file": "episodes/009-the-lighthouse-without-a-sea-7.mp3",
+    "bytes": 11522304,
+    "seconds": 720,
+    "published": "2026-12-10T15:07:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
