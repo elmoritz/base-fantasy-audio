@@ -97,5 +97,16 @@
     "published": "2026-12-10T15:08:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-011",
+    "title": "11. The Lighthouse Without a Sea, Chapter Nine: Keep It Burning",
+    "description": "Wren walks home with a message in her pocket. Small things are changing on the flats, Low Harrow comes down to look, and the voice in the lamp finally hears what it has been asking about.",
+    "file": "episodes/011-the-lighthouse-without-a-sea-9.mp3",
+    "bytes": 13150464,
+    "seconds": 822,
+    "published": "2026-12-10T15:09:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
