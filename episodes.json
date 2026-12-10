@@ -20,5 +20,16 @@
     "published": "2026-12-10T15:01:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-004",
+    "title": "4. The Lighthouse Without a Sea, Chapter Two: The Way Down",
+    "description": "Wren goes down to the Saltbed at dusk, and the white comes up to meet her. At the bottom waits a lighthouse, a keeper who doesn't want an apprentice, and a voice in the lamp.",
+    "file": "episodes/004-the-lighthouse-without-a-sea-2.mp3",
+    "bytes": 13087488,
+    "seconds": 818,
+    "published": "2026-12-10T15:02:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
