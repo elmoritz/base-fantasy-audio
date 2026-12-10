@@ -31,5 +31,16 @@
     "published": "2026-12-10T15:02:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-005",
+    "title": "5. The Lighthouse Without a Sea, Chapter Three: Something Answered",
+    "description": "Wren's first full evening at the lighthouse: wick, lens, oil and the logbook. Orrin can't hear the voice in the lamp, so Wren tells him what it says, until something happens that has never happened before.",
+    "file": "episodes/005-the-lighthouse-without-a-sea-3.mp3",
+    "bytes": 13198848,
+    "seconds": 825,
+    "published": "2026-12-10T15:03:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
