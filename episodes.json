@@ -64,5 +64,16 @@
     "published": "2026-12-10T15:05:00Z",
     "status": "draft",
     "voice": "af_heart"
+  },
+  {
+    "id": "thursday-tales-008",
+    "title": "8. The Lighthouse Without a Sea, Chapter Six: What Rain Sounds Like",
+    "description": "The voice in the lamp has never heard rain, so Wren tries to give it some. In return it tells her a little of what it remembers, and one word changes what Wren must do next.",
+    "file": "episodes/008-the-lighthouse-without-a-sea-6.mp3",
+    "bytes": 13372032,
+    "seconds": 836,
+    "published": "2026-12-10T15:06:00Z",
+    "status": "draft",
+    "voice": "af_heart"
   }
 ]
