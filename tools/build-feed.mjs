@@ -20,7 +20,7 @@ const items = episodes.map((e) => `
       <guid isPermaLink="false">${esc(e.id)}</guid>
       <pubDate>${rfc(e.published)}</pubDate>
       <itunes:duration>${hms(e.seconds)}</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
+${e.season ? `      <itunes:season>${e.season}</itunes:season>\n` : ""}${e.episode ? `      <itunes:episode>${e.episode}</itunes:episode>\n` : ""}      <itunes:episodeType>${e.season ? "full" : "bonus"}</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>`).join("");
 
@@ -35,6 +35,7 @@ writeFileSync(root + "feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
     <itunes:author>${esc(show.author)}</itunes:author>
     <itunes:image href="${esc(base + "/cover.png")}"/>
     <itunes:category text="Fiction"/>
+    <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>${items}
   </channel>

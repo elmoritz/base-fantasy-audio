@@ -1,7 +1,7 @@
 [
   {
     "id": "thursday-tales-001",
-    "title": "1. The Lantern-Keeper's Step",
+    "title": "The Lantern-Keeper's Step",
     "description": "Mara Fell lights the lanterns on Wick Street and sweeps her step. One morning a boy in squeaky new armour is sitting on it.",
     "file": "episodes/001-the-lantern-keepers-step.mp3",
     "bytes": 3835392,
@@ -12,101 +12,119 @@
   },
   {
     "id": "thursday-tales-003",
-    "title": "3. The Lighthouse Without a Sea, Chapter One: The Girl Who Hears Things",
+    "title": "The Lighthouse Without a Sea 1: The Girl Who Hears Things",
     "description": "In Low Harrow, Wren Ashby hears the small gods in ovens and hearths and has learned to keep quiet about it. Then the town decides to let the old lighthouse go dark, and one night every flame in the house speaks with the same voice.",
     "file": "episodes/003-the-lighthouse-without-a-sea-1.mp3",
     "bytes": 12204288,
     "seconds": 763,
     "published": "2026-12-10T15:01:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 1
   },
   {
     "id": "thursday-tales-004",
-    "title": "4. The Lighthouse Without a Sea, Chapter Two: The Way Down",
+    "title": "The Lighthouse Without a Sea 2: The Way Down",
     "description": "Wren goes down to the Saltbed at dusk, and the white comes up to meet her. At the bottom waits a lighthouse, a keeper who doesn't want an apprentice, and a voice in the lamp.",
     "file": "episodes/004-the-lighthouse-without-a-sea-2.mp3",
     "bytes": 13087488,
     "seconds": 818,
     "published": "2026-12-10T15:02:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 2
   },
   {
     "id": "thursday-tales-005",
-    "title": "5. The Lighthouse Without a Sea, Chapter Three: Something Answered",
+    "title": "The Lighthouse Without a Sea 3: Something Answered",
     "description": "Wren's first full evening at the lighthouse: wick, lens, oil and the logbook. Orrin can't hear the voice in the lamp, so Wren tells him what it says, until something happens that has never happened before.",
     "file": "episodes/005-the-lighthouse-without-a-sea-3.mp3",
     "bytes": 13198848,
     "seconds": 825,
     "published": "2026-12-10T15:03:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 3
   },
   {
     "id": "thursday-tales-006",
-    "title": "6. The Lighthouse Without a Sea, Chapter Four: Signals",
+    "title": "The Lighthouse Without a Sea 4: Signals",
     "description": "An old book of light signals comes out of a sea chest, and Wren learns to work the shutter. When they finally ask their question across the flats, the reply makes no sense.",
     "file": "episodes/006-the-lighthouse-without-a-sea-4.mp3",
     "bytes": 12585984,
     "seconds": 787,
     "published": "2026-12-10T15:04:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 4
   },
   {
     "id": "thursday-tales-007",
-    "title": "7. The Lighthouse Without a Sea, Chapter Five: Low Harrow",
+    "title": "The Lighthouse Without a Sea 5: Low Harrow",
     "description": "Wren goes back up to Low Harrow to argue for the lighthouse's oil. She fumbles at the council hall, and finds help where she didn't expect it, in an old harbour office and on a chart nobody asks about.",
     "file": "episodes/007-the-lighthouse-without-a-sea-5.mp3",
     "bytes": 13405824,
     "seconds": 838,
     "published": "2026-12-10T15:05:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 5
   },
   {
     "id": "thursday-tales-008",
-    "title": "8. The Lighthouse Without a Sea, Chapter Six: What Rain Sounds Like",
+    "title": "The Lighthouse Without a Sea 6: What Rain Sounds Like",
     "description": "The voice in the lamp has never heard rain, so Wren tries to give it some. In return it tells her a little of what it remembers, and one word changes what Wren must do next.",
     "file": "episodes/008-the-lighthouse-without-a-sea-6.mp3",
     "bytes": 13372032,
     "seconds": 836,
     "published": "2026-12-10T15:06:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 6
   },
   {
     "id": "thursday-tales-009",
-    "title": "9. The Lighthouse Without a Sea, Chapter Seven: The Crossing",
+    "title": "The Lighthouse Without a Sea 7: The Crossing",
     "description": "Three days and nights alone on the Saltbed: brine pools, old boat ribs and tall grey birds. When the white rises again, Wren remembers what the beam taught her.",
     "file": "episodes/009-the-lighthouse-without-a-sea-7.mp3",
     "bytes": 11522304,
     "seconds": 720,
     "published": "2026-12-10T15:07:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 7
   },
   {
     "id": "thursday-tales-010",
-    "title": "10. The Lighthouse Without a Sea, Chapter Eight: The Far Light",
+    "title": "The Lighthouse Without a Sea 8: The Far Light",
     "description": "At the end of her crossing Wren finds out who has been answering the light, why their replies never made sense, and what has been waiting so long in the dark.",
     "file": "episodes/010-the-lighthouse-without-a-sea-8.mp3",
     "bytes": 12544128,
     "seconds": 784,
     "published": "2026-12-10T15:08:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 8
   },
   {
     "id": "thursday-tales-011",
-    "title": "11. The Lighthouse Without a Sea, Chapter Nine: Keep It Burning",
+    "title": "The Lighthouse Without a Sea 9: Keep It Burning",
     "description": "Wren walks home with a message in her pocket. Small things are changing on the flats, Low Harrow comes down to look, and the voice in the lamp finally hears what it has been asking about.",
     "file": "episodes/011-the-lighthouse-without-a-sea-9.mp3",
     "bytes": 13150464,
     "seconds": 822,
     "published": "2026-12-10T15:09:00Z",
     "status": "draft",
-    "voice": "af_heart"
+    "voice": "af_heart",
+    "season": 1,
+    "episode": 9
   }
 ]
