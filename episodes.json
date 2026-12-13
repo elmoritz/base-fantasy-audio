@@ -165,5 +165,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 3
+  },
+  {
+    "id": "thursday-tales-015",
+    "title": "The Goblin Nobody Wanted 4: Beneath Notice",
+    "description": "Mila learns that nobody looks at goblins, and goes where she isn't meant to be. What she overhears isn't meant for her either.",
+    "file": "episodes/015-the-goblin-nobody-wanted-4.mp3",
+    "bytes": 13841664,
+    "seconds": 865,
+    "published": "2026-12-14T08:04:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 4
   }
 ]
