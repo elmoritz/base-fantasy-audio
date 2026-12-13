@@ -152,5 +152,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 2
+  },
+  {
+    "id": "thursday-tales-014",
+    "title": "The Goblin Nobody Wanted 3: Mirebank",
+    "description": "The town of Mirebank sits crooked in the mud. Mila tries to sell what she found, and meets someone else who got what nobody wanted.",
+    "file": "episodes/014-the-goblin-nobody-wanted-3.mp3",
+    "bytes": 13235712,
+    "seconds": 827,
+    "published": "2026-12-14T08:03:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 3
   }
 ]
