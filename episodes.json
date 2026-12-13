@@ -191,5 +191,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 5
+  },
+  {
+    "id": "thursday-tales-017",
+    "title": "The Goblin Nobody Wanted 6: Cold Ground",
+    "description": "Mila wakes weak, with a hole in her memory. With Nib's help she sets out to learn what happened down there.",
+    "file": "episodes/017-the-goblin-nobody-wanted-6.mp3",
+    "bytes": 13886208,
+    "seconds": 868,
+    "published": "2026-12-14T08:06:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 6
   }
 ]
