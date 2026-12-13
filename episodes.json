@@ -126,5 +126,18 @@
     "voice": "af_heart",
     "season": 1,
     "episode": 9
+  },
+  {
+    "id": "thursday-tales-012",
+    "title": "The Goblin Nobody Wanted 1: Leftovers",
+    "description": "Mila spends her savings on a used headset to get away from school for a while. The game has other plans for her.",
+    "file": "episodes/012-the-goblin-nobody-wanted-1.mp3",
+    "bytes": 12789504,
+    "seconds": 799,
+    "published": "2026-12-14T08:01:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 1
   }
 ]
