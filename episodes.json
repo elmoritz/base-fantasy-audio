@@ -178,5 +178,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 4
+  },
+  {
+    "id": "thursday-tales-016",
+    "title": "The Goblin Nobody Wanted 5: Down the Sink",
+    "description": "Mila follows the lens into the old dungeon under the town, and finds more than she was looking for.",
+    "file": "episodes/016-the-goblin-nobody-wanted-5.mp3",
+    "bytes": 12124800,
+    "seconds": 758,
+    "published": "2026-12-14T08:05:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 5
   }
 ]
