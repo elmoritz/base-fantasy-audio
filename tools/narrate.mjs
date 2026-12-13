@@ -13,20 +13,52 @@ if (!input || !output) {
 }
 
 
+// A paragraph that is an In-world System display gets a soft chime (two rising
+// music-box notes) before it, and its label is not read aloud. CHIME=0 turns it off.
+const SYSTEM_LABEL = /^\s*(?:>\s*)?\**\s*In-world System display:?\s*\**:?\s*/i;
+
 function toParagraphs(md) {
   const body = md.replace(/^---\n[\s\S]*?\n---\n/, "");
   return body
     .replace(/<!--[\s\S]*?-->/g, "")
     .split(/\n\s*\n/)
-    .map((p) => p
+    .map((p) => {
+      const system = SYSTEM_LABEL.test(p);
+      return { system, text: clean(system ? p.replace(SYSTEM_LABEL, "") : p) };
+    })
+    .filter((p) => p.text && !/^(—|-|\*){3,}$/.test(p.text));
+}
+
+function clean(p) {
+  return p
       .replace(/^#+\s*/gm, "")
       .replace(/^>\s?/gm, "")
       .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
       .replace(/[*_`]/g, "")
       .replace(/^\s*([-*]|\d+\.)\s+/gm, "")
       .replace(/\s+/g, " ")
-      .trim())
-    .filter((p) => p && !/^(—|-|\*){3,}$/.test(p));
+      .trim();
+}
+
+// Chime B: C5 then G5, soft attack, slow decay, about -13 dBFS peak.
+function chime(rate) {
+  const dur = 1.8, n = Math.floor(rate * dur), buf = new Float32Array(n);
+  for (const [f, t0, amp] of [[523.25, 0, 0.9], [783.99, 0.18, 0.8]]) {
+    for (let i = Math.floor(t0 * rate); i < n; i++) {
+      const t = i / rate - t0;
+      const env = Math.min(1, t / 0.012) * Math.exp(-t * 2.6);
+      buf[i] += amp * env * (Math.sin(2 * Math.PI * f * t)
+        + 0.25 * Math.sin(4 * Math.PI * f * t) * Math.exp(-t * 4)
+        + 0.08 * Math.sin(2 * Math.PI * f * 3.01 * t) * Math.exp(-t * 6));
+    }
+  }
+  let peak = 0;
+  for (const v of buf) peak = Math.max(peak, Math.abs(v));
+  for (let i = 0; i < n; i++) {
+    const fade = i > n - rate * 0.15 ? (n - i) / (rate * 0.15) : 1;
+    buf[i] = (buf[i] / peak) * 0.22 * fade;
+  }
+  return buf;
 }
 
 // Keep each request well under Kokoro's token window.
@@ -47,7 +79,10 @@ const paragraphs = toParagraphs(readFileSync(input, "utf8"));
 let rate = 24000;
 const parts = [];
 for (const [i, p] of paragraphs.entries()) {
-  for (const c of chunks(p)) {
+  if (p.system && process.env.CHIME !== "0") {
+    parts.push(new Float32Array(Math.round(rate * 0.3)), chime(rate), new Float32Array(Math.round(rate * 0.2)));
+  }
+  for (const c of chunks(p.text)) {
     const audio = await tts.generate(c, { voice });
     rate = audio.sampling_rate;
     parts.push(audio.audio, new Float32Array(Math.round(rate * 0.12)));
