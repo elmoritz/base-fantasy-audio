@@ -256,5 +256,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 10
+  },
+  {
+    "id": "thursday-tales-022",
+    "title": "The Goblin Nobody Wanted 11: Hands",
+    "description": "Down in the Sink, Mila has a few minutes and everything she's gathered. Up on the river, someone else is holding on.",
+    "file": "episodes/022-the-goblin-nobody-wanted-11.mp3",
+    "bytes": 11538816,
+    "seconds": 721,
+    "published": "2026-12-14T08:11:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 11
   }
 ]
