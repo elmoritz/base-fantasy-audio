@@ -269,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 11
+  },
+  {
+    "id": "thursday-tales-023",
+    "title": "The Goblin Nobody Wanted 12: What's Worth Keeping",
+    "description": "Mirebank wakes up different. So does Mila, in both her worlds. The last chapter of this book.",
+    "file": "episodes/023-the-goblin-nobody-wanted-12.mp3",
+    "bytes": 11192064,
+    "seconds": 699,
+    "published": "2026-12-14T08:12:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 12
   }
 ]
