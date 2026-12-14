@@ -230,5 +230,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 8
+  },
+  {
+    "id": "thursday-tales-020",
+    "title": "The Goblin Nobody Wanted 9: Low Water",
+    "description": "Four nights run out. Down in the dark, Mila has to choose between two things she can't hold at once.",
+    "file": "episodes/020-the-goblin-nobody-wanted-9.mp3",
+    "bytes": 12380928,
+    "seconds": 774,
+    "published": "2026-12-14T08:09:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 9
   }
 ]
