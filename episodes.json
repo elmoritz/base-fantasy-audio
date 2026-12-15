@@ -135,7 +135,7 @@
     "bytes": 26832384,
     "seconds": 1677,
     "published": "2026-12-14T08:01:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 1
@@ -148,7 +148,7 @@
     "bytes": 25039488,
     "seconds": 1565,
     "published": "2026-12-14T08:02:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 2
@@ -161,7 +161,7 @@
     "bytes": 27491328,
     "seconds": 1718,
     "published": "2026-12-14T08:03:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 3
@@ -174,7 +174,7 @@
     "bytes": 24716544,
     "seconds": 1545,
     "published": "2026-12-14T08:04:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 4
@@ -187,7 +187,7 @@
     "bytes": 21612672,
     "seconds": 1351,
     "published": "2026-12-14T08:05:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 5
@@ -200,7 +200,7 @@
     "bytes": 23387136,
     "seconds": 1462,
     "published": "2026-12-14T08:06:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 6
@@ -213,7 +213,7 @@
     "bytes": 21851904,
     "seconds": 1366,
     "published": "2026-12-14T08:07:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 7
@@ -226,7 +226,7 @@
     "bytes": 24681984,
     "seconds": 1543,
     "published": "2026-12-14T08:08:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 8
@@ -239,7 +239,7 @@
     "bytes": 29660544,
     "seconds": 1854,
     "published": "2026-12-14T08:09:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 9
@@ -252,7 +252,7 @@
     "bytes": 22549632,
     "seconds": 1409,
     "published": "2026-12-14T08:10:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 10
@@ -265,7 +265,7 @@
     "bytes": 24615552,
     "seconds": 1538,
     "published": "2026-12-14T08:11:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 11
@@ -278,7 +278,7 @@
     "bytes": 23358336,
     "seconds": 1460,
     "published": "2026-12-14T08:12:00Z",
-    "status": "draft",
+    "status": "merged",
     "voice": "af_heart",
     "season": 2,
     "episode": 12
