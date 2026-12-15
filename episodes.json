@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-021",
-    "title": "The Goblin Nobody Wanted 10: Ask Us",
-    "description": "Mila learns that the goblins have been waiting a long time for someone to ask them. At school, she finally says something.",
-    "file": "episodes/021-the-goblin-nobody-wanted-10.mp3",
-    "bytes": 12462720,
-    "seconds": 779,
-    "published": "2026-12-14T08:10:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 10
-  },
-  {
     "id": "thursday-tales-022",
     "title": "The Goblin Nobody Wanted 11: Hands",
     "description": "Down in the Sink, Mila has a few minutes and everything she's gathered. Up on the river, someone else is holding on.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 9
+  },
+  {
+    "id": "thursday-tales-021-v2",
+    "title": "The Goblin Nobody Wanted 10: Ask Us",
+    "description": "Mila learns that the goblins have been waiting a long time for someone to ask them. At school, she finally says something.",
+    "file": "episodes/021-the-goblin-nobody-wanted-10-v2.mp3",
+    "bytes": 22549632,
+    "seconds": 1409,
+    "published": "2026-12-14T08:10:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 10
   }
 ]
