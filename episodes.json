@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-019",
-    "title": "The Goblin Nobody Wanted 8: Mending",
-    "description": "The goblins gather what they can find. The System makes Mila an offer, and she has to decide who she wants to be.",
-    "file": "episodes/019-the-goblin-nobody-wanted-8.mp3",
-    "bytes": 10804608,
-    "seconds": 675,
-    "published": "2026-12-14T08:08:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 8
-  },
-  {
     "id": "thursday-tales-020",
     "title": "The Goblin Nobody Wanted 9: Low Water",
     "description": "Four nights run out. Down in the dark, Mila has to choose between two things she can't hold at once.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 7
+  },
+  {
+    "id": "thursday-tales-019-v2",
+    "title": "The Goblin Nobody Wanted 8: Mending",
+    "description": "The goblins gather what they can find. The System makes Mila an offer, and she has to decide who she wants to be.",
+    "file": "episodes/019-the-goblin-nobody-wanted-8-v2.mp3",
+    "bytes": 24681984,
+    "seconds": 1543,
+    "published": "2026-12-14T08:08:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 8
   }
 ]
