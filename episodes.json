@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-022",
-    "title": "The Goblin Nobody Wanted 11: Hands",
-    "description": "Down in the Sink, Mila has a few minutes and everything she's gathered. Up on the river, someone else is holding on.",
-    "file": "episodes/022-the-goblin-nobody-wanted-11.mp3",
-    "bytes": 11538816,
-    "seconds": 721,
-    "published": "2026-12-14T08:11:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 11
-  },
-  {
     "id": "thursday-tales-023",
     "title": "The Goblin Nobody Wanted 12: What's Worth Keeping",
     "description": "Mirebank wakes up different. So does Mila, in both her worlds. The last chapter of this book.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 10
+  },
+  {
+    "id": "thursday-tales-022-v2",
+    "title": "The Goblin Nobody Wanted 11: Hands",
+    "description": "Down in the Sink, Mila has a few minutes and everything she's gathered. Up on the river, someone else is holding on.",
+    "file": "episodes/022-the-goblin-nobody-wanted-11-v2.mp3",
+    "bytes": 24615552,
+    "seconds": 1538,
+    "published": "2026-12-14T08:11:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 11
   }
 ]
