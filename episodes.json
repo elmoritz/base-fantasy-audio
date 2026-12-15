@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-018",
-    "title": "The Goblin Nobody Wanted 7: The Guild",
-    "description": "Strangers in grey coats come to the heaps asking for a goblin. One of them says something Mila has heard before.",
-    "file": "episodes/018-the-goblin-nobody-wanted-7.mp3",
-    "bytes": 11843328,
-    "seconds": 740,
-    "published": "2026-12-14T08:07:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 7
-  },
-  {
     "id": "thursday-tales-019",
     "title": "The Goblin Nobody Wanted 8: Mending",
     "description": "The goblins gather what they can find. The System makes Mila an offer, and she has to decide who she wants to be.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 6
+  },
+  {
+    "id": "thursday-tales-018-v2",
+    "title": "The Goblin Nobody Wanted 7: The Guild",
+    "description": "Strangers in grey coats come to the heaps asking for a goblin. One of them says something Mila has heard before.",
+    "file": "episodes/018-the-goblin-nobody-wanted-7-v2.mp3",
+    "bytes": 21851904,
+    "seconds": 1366,
+    "published": "2026-12-14T08:07:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 7
   }
 ]
