@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-013",
-    "title": "The Goblin Nobody Wanted 2: The Heaps",
-    "description": "Mila wakes on a refuse heap in a body she didn't choose. A small goblin shows her where she is, and an old one shares her soup.",
-    "file": "episodes/013-the-goblin-nobody-wanted-2.mp3",
-    "bytes": 13800576,
-    "seconds": 862,
-    "published": "2026-12-14T08:02:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 2
-  },
-  {
     "id": "thursday-tales-014",
     "title": "The Goblin Nobody Wanted 3: Mirebank",
     "description": "The town of Mirebank sits crooked in the mud. Mila tries to sell what she found, and meets someone else who got what nobody wanted.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 1
+  },
+  {
+    "id": "thursday-tales-013-v2",
+    "title": "The Goblin Nobody Wanted 2: The Heaps",
+    "description": "Mila wakes on a refuse heap in a body she didn't choose. A small goblin shows her where she is, and an old one shares her soup.",
+    "file": "episodes/013-the-goblin-nobody-wanted-2-v2.mp3",
+    "bytes": 25039488,
+    "seconds": 1565,
+    "published": "2026-12-14T08:02:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 2
   }
 ]
