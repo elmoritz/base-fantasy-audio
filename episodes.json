@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-015",
-    "title": "The Goblin Nobody Wanted 4: Beneath Notice",
-    "description": "Mila learns that nobody looks at goblins, and goes where she isn't meant to be. What she overhears isn't meant for her either.",
-    "file": "episodes/015-the-goblin-nobody-wanted-4.mp3",
-    "bytes": 13841664,
-    "seconds": 865,
-    "published": "2026-12-14T08:04:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 4
-  },
-  {
     "id": "thursday-tales-016",
     "title": "The Goblin Nobody Wanted 5: Down the Sink",
     "description": "Mila follows the lens into the old dungeon under the town, and finds more than she was looking for.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 3
+  },
+  {
+    "id": "thursday-tales-015-v2",
+    "title": "The Goblin Nobody Wanted 4: Beneath Notice",
+    "description": "Mila learns that nobody looks at goblins, and goes where she isn't meant to be. What she overhears isn't meant for her either.",
+    "file": "episodes/015-the-goblin-nobody-wanted-4-v2.mp3",
+    "bytes": 24716544,
+    "seconds": 1545,
+    "published": "2026-12-14T08:04:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 4
   }
 ]
