@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-023",
-    "title": "The Goblin Nobody Wanted 12: What's Worth Keeping",
-    "description": "Mirebank wakes up different. So does Mila, in both her worlds. The last chapter of this book.",
-    "file": "episodes/023-the-goblin-nobody-wanted-12.mp3",
-    "bytes": 11192064,
-    "seconds": 699,
-    "published": "2026-12-14T08:12:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 12
-  },
-  {
     "id": "thursday-tales-012-v3",
     "title": "The Goblin Nobody Wanted 1: Leftovers",
     "description": "Mila spends her savings on a used headset to get away from school for a while. The game has other plans for her.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 11
+  },
+  {
+    "id": "thursday-tales-023-v2",
+    "title": "The Goblin Nobody Wanted 12: What's Worth Keeping",
+    "description": "Mirebank wakes up different. So does Mila, in both her worlds. The last chapter of this book.",
+    "file": "episodes/023-the-goblin-nobody-wanted-12-v2.mp3",
+    "bytes": 23358336,
+    "seconds": 1460,
+    "published": "2026-12-14T08:12:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 12
   }
 ]
