@@ -128,19 +128,6 @@
     "episode": 9
   },
   {
-    "id": "thursday-tales-016",
-    "title": "The Goblin Nobody Wanted 5: Down the Sink",
-    "description": "Mila follows the lens into the old dungeon under the town, and finds more than she was looking for.",
-    "file": "episodes/016-the-goblin-nobody-wanted-5.mp3",
-    "bytes": 12124800,
-    "seconds": 758,
-    "published": "2026-12-14T08:05:00Z",
-    "status": "draft",
-    "voice": "af_heart",
-    "season": 2,
-    "episode": 5
-  },
-  {
     "id": "thursday-tales-017",
     "title": "The Goblin Nobody Wanted 6: Cold Ground",
     "description": "Mila wakes weak, with a hole in her memory. With Nib's help she sets out to learn what happened down there.",
@@ -282,5 +269,18 @@
     "voice": "af_heart",
     "season": 2,
     "episode": 4
+  },
+  {
+    "id": "thursday-tales-016-v2",
+    "title": "The Goblin Nobody Wanted 5: Down the Sink",
+    "description": "Mila follows the lens into the old dungeon under the town, and finds more than she was looking for.",
+    "file": "episodes/016-the-goblin-nobody-wanted-5-v2.mp3",
+    "bytes": 21612672,
+    "seconds": 1351,
+    "published": "2026-12-14T08:05:00Z",
+    "status": "draft",
+    "voice": "af_heart",
+    "season": 2,
+    "episode": 5
   }
 ]
